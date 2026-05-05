@@ -1,0 +1,4 @@
+phase,avg_time_nanos,avg_operations,count
+insert,2087.6406,9.8281,10000
+search,6377.46,10.19,100
+delete,4636.043,11.0,1000
